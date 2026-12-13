@@ -65,3 +65,7 @@ cmus/cache
 cmus/*history
 cmus/autosave
 cmus/lib.pl
+
+# fx runtime/session data: local only
+fx/*
+!fx/settings.json

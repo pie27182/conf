@@ -1,0 +1,156 @@
+model = "deepseek-flash"
+provider = "deepseek"
+max_tokens = 16384
+max_text_file_size = 1048576
+subagent_max_read_lines = 2000
+subagent_max_grep_results = 200
+subagent_max_find_results = 200
+compact_enabled = false
+default_permission_mode = "standard"
+default_prompt = "code"
+edit_system = "similarity"
+show_tool_details = 3
+
+[retry]
+max_attempts = 3
+initial_backoff_ms = 500
+max_backoff_ms = 10000
+
+[custom_providers.deepseek]
+provider_type = "openai"
+base_url = "https://api.deepseek.com"
+api_key_env = "DEEPSEEK_API_KEY"
+
+[[statusline.lines]]
+
+[[statusline.lines.segments]]
+item = "cwd"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = "  "
+
+[[statusline.lines.segments]]
+item = "git_branch"
+color = "grey"
+left = "("
+right = ")"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " | "
+
+[[statusline.lines.segments]]
+item = "model"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = "  |  "
+
+[[statusline.lines.segments]]
+item = "context_used"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = "/"
+
+[[statusline.lines.segments]]
+item = "context_max"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " "
+
+[[statusline.lines.segments]]
+item = "context_percentage"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = "  ⇑"
+
+[[statusline.lines.segments]]
+item = "tokens_input"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " ⇓"
+
+[[statusline.lines.segments]]
+item = "tokens_output"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "flex_separator"
+
+[[statusline.lines.segments]]
+item = "loop"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " "
+
+[[statusline.lines.segments]]
+item = "mode"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " "
+
+[[statusline.lines.segments]]
+item = "cost"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " "
+
+[[statusline.lines.segments]]
+item = "btw"
+color = "grey"
+
+[[statusline.lines.segments]]
+item = "separator"
+text = " "
+
+[[statusline.lines.segments]]
+item = "prompt"
+color = "grey"
+
+[quick_models.deepseek-v4-pro]
+provider = "deepseek"
+model = "deepseek/deepseek-v4-pro"
+input_token_cost = 0.435
+output_token_cost = 0.87
+
+[quick_models.deepseek-v4-flash]
+provider = "deepseek"
+model = "deepseek/deepseek-v4-flash"
+input_token_cost = 0.0983
+output_token_cost = 0.1966
+
+[quick_models.deepseek-flash]
+provider = "deepseek"
+model = "deepseek-flash"
+input_token_cost = 0.0
+output_token_cost = 0.0
+context_window = 1048576
+
+[chain]
+brainstorm-to-plan = false
+plan-to-code = false
+code-to-review = false
+
+[advisor]
+enabled = false
+model = "deepseek-flash"
+max_uses = 3
+human_handoff = true
+advisor_kilobytes_limit = 256

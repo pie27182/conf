@@ -1,0 +1,5 @@
+: "${XDG_RUNTIME_DIR:=/run/user/$(id -u)}"
+if [ "$(tty 2>/dev/null)" = /dev/tty1 ] && [ -z "${NIRI_RUNNING-}" ] && [ -z "${DISPLAY-}" ] && [ -z "${WAYLAND_DISPLAY-}" ]; then
+  export NIRI_RUNNING=1 XDG_SESSION_TYPE=wayland XDG_CURRENT_DESKTOP=niri
+  exec niri-session
+fi

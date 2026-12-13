@@ -1,0 +1,33 @@
+case $- in
+  (*i*) ;;
+  (*) return 0 ;;
+esac
+
+export YASH_LOADPATH="$HOME/.local/share/yash:/usr/share/yash"
+. --autoload --no-alias initialization/common
+YASH_PS1R=
+
+: "${XDG_RUNTIME_DIR:=/run/user/$(id -u)}"
+
+export SYSTEMD_PAGER=''
+export TERMINAL=footclient
+export MANPAGER='nvim +Man!'
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+export ANDROID_HOME=/opt/android-sdk
+
+export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$ANDROID_HOME/cmdline-tools/latest/bin:$ANDROID_HOME/build-tools/33.0.2:$PATH"
+
+alias run0='run0 --background='
+
+export HTTP_PROXY=http://127.0.0.1:10808
+export HTTPS_PROXY=$HTTP_PROXY
+export ALL_PROXY=socks5h://127.0.0.1:10809
+export http_proxy=$HTTP_PROXY
+export https_proxy=$HTTPS_PROXY
+export all_proxy=$ALL_PROXY
+export NO_PROXY=localhost,127.0.0.1,::1
+export no_proxy=$NO_PROXY
+
+. "${XDG_CONFIG_HOME:-$HOME/.config}/yash/secrets"
+
+YASH_PS1='${${PWD/#$HOME/\~}##*/} \$ '

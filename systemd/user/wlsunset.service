@@ -1,8 +1,13 @@
 [Unit]
+Description=wlsunset
 PartOf=graphical-session.target
 After=graphical-session.target
 Requisite=graphical-session.target
 
 [Service]
+ExecCondition=/bin/sh -c '/usr/bin/wayland-info | /usr/bin/grep -q zwlr_gamma_control_manager_v1'
 ExecStart=/usr/bin/wlsunset -l 55.7483 -L 37.6171 -T 6400
 Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

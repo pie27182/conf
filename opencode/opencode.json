@@ -1,0 +1,125 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "websearch": {
+    "provider": "exa"
+  },
+  "permissions": [
+    {
+      "action": "edit",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "shell",
+      "resource": "speak *",
+      "effect": "allow"
+    },
+    {
+      "action": "shell",
+      "resource": "*",
+      "effect": "ask"
+    },
+    {
+      "action": "webfetch",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "websearch",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "firefox_*",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "execute",
+      "resource": "*",
+      "effect": "allow"
+    },
+    {
+      "action": "subagent",
+      "resource": "*",
+      "effect": "allow"
+    }
+  ],
+  "mcp": {
+    "servers": {
+      "context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp",
+        "codemode": true
+      },
+      "rea": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "rea-agents@latest",
+          "mcp"
+        ],
+        "codemode": true
+      },
+      "github": {
+        "type": "local",
+        "command": [
+          "/home/John/.local/bin/github-mcp-server",
+          "stdio"
+        ],
+        "environment": {
+          "GITHUB_PERSONAL_ACCESS_TOKEN": "{env:GITHUB_MCP_TOKEN}",
+          "GITHUB_TOOLSETS": "repos,issues,pull_requests,users"
+        },
+        "codemode": true
+      },
+      "firefox": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@mozilla/firefox-devtools-mcp@latest",
+          "--connect-existing",
+          "--marionette-port",
+          "2828",
+          "--tool-preset",
+          "all"
+        ],
+        "codemode": true
+      },
+      "arxiv": {
+        "type": "local",
+        "command": [
+          "/usr/bin/uvx",
+          "arxiv-mcp-server"
+        ],
+        "codemode": true
+      },
+      "paper-search": {
+        "type": "local",
+        "command": [
+          "/usr/bin/uvx",
+          "--with",
+          "mcp<2",
+          "paper-search-mcp"
+        ],
+        "codemode": true
+      },
+      "computer-use": {
+        "type": "local",
+        "command": [
+          "npx",
+          "-y",
+          "@agent-sh/computer-use-linux",
+          "mcp"
+        ],
+        "codemode": true,
+        "environment": {
+          "YDOTOOL_SOCKET": "/run/user/1000/.ydotool_socket"
+        }
+      }
+    }
+  },
+  "plugins": []
+}

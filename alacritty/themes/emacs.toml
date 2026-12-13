@@ -1,0 +1,39 @@
+[colors.primary]
+background = "#FFFFFF" # Pure White
+foreground = "#000000" # Pure Black
+bright_foreground = "#000000"
+dim_foreground = "#333333"
+
+[colors.normal]
+black   = "#000000"
+red     = "#B22222" # Firebrick (Comments)
+green   = "#228B22" # ForestGreen (Types)
+yellow  = "#A0522D" # Sienna (Variables)
+blue    = "#0000FF" # Blue (Functions)
+magenta = "#A020F0" # Purple (Keywords)
+cyan    = "#008B8B" # DarkCyan (Constants)
+white   = "#BFBFBF" # Grey75 (Mode-line)
+
+[colors.bright]
+black   = "#7F7F7F" # Gray
+red     = "#FF0000" # Red
+green   = "#00FF00" # Green
+yellow  = "#FFFF00" # Yellow
+blue    = "#5C5CFF" # Light Blue
+magenta = "#FF00FF" # Magenta
+cyan    = "#00FFFF" # Cyan
+white   = "#FFFFFF" # White
+
+[colors.dim]
+black   = "#333333"
+red     = "#8B0000"
+green   = "#006400"
+yellow  = "#8B4513"
+blue    = "#00008B"
+magenta = "#8B008B"
+cyan    = "#008B8B"
+white   = "#E5E5E5" # Grey90
+
+[colors.cursor]
+cursor = "#000000" # Classic block cursor
+text   = "#FFFFFF"

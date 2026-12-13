@@ -1,0 +1,7 @@
+line-length = 99
+
+[lint]
+extend-select = ["E501", "W505"]
+
+[lint.pycodestyle]
+max-doc-length = 72

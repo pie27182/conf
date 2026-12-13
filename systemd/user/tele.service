@@ -1,0 +1,10 @@
+[Unit]
+Description=tele, the Telegram connection with no window
+
+[Service]
+ExecStart="/usr/bin/tele" "daemon" "--service" "--config" "/home/John/.config/tele/config.yml"
+Restart=always
+RestartSec=1
+
+[Install]
+WantedBy=default.target

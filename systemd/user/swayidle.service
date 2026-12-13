@@ -4,5 +4,5 @@ After=graphical-session.target
 Requisite=graphical-session.target
 
 [Service]
-ExecStart=/usr/bin/swayidle -w timeout 110 "niri msg action power-off-monitors" timeout 111 "swaylock -f -s fill -c 282828" before-sleep "swaylock -f -s fill -c 282828"
+ExecStart=/usr/bin/swayidle -w timeout 220 'niri msg action power-off-monitors' timeout 221 'swaylock' before-sleep 'swaylock' timeout 900 'systemctl suspend'
 Restart=on-failure

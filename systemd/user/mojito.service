@@ -1,0 +1,13 @@
+[Unit]
+Description=mojito status bar
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+ConditionEnvironment=XDG_CURRENT_DESKTOP=slgro
+
+[Service]
+ExecStart=/home/John/.local/bin/mojito-run
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

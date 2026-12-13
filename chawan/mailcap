@@ -1,0 +1,4 @@
+application/pdf; zathura %s; test=test -n "$WAYLAND_DISPLAY"
+image/*; imv %s; test=test -n "$WAYLAND_DISPLAY"
+video/*; mpv %s; test=test -n "$WAYLAND_DISPLAY"
+audio/*; mpv --no-video %s; test=test -n "$WAYLAND_DISPLAY"

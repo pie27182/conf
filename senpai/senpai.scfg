@@ -1,0 +1,3 @@
+address "irc.ergo.chat"
+nickname "pie99"
+password-cmd printenv IRC_PASS

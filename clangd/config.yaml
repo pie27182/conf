@@ -1,0 +1,17 @@
+---
+CompileFlags:
+  Add: [-Wall, -Wextra, -Wpedantic, -Wshadow, -Wconversion, -Wsign-conversion,
+        -Wformat=2, -Wimplicit-fallthrough, -Wfloat-equal]
+
+---
+If:
+  PathMatch: .*\.(cpp|cc|cxx|hpp|hh|hxx)$
+CompileFlags:
+  Add: [-std=c++26 ] # -stdlib=libc++, -fmodules
+
+---
+If:
+  PathMatch: .*\.c$
+CompileFlags:
+  Add: [-std=c17]
+

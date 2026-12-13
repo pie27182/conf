@@ -1,0 +1,16 @@
+[Unit]
+Description=Lock screen on graphical session start
+# Ждем запуска графики
+After=graphical-session.target
+# Убеждаемся, что сессия действительно запущена
+Requisite=graphical-session.target
+
+[Service]
+Type=forking
+# -f заставляет swaylock уйти в фон, что сигнализирует systemd об успехе
+ExecStart=/usr/bin/swaylock
+# Не перезапускать, если я просто разблокировал экран (процесс завершился)
+Restart=no
+
+[Install]
+WantedBy=graphical-session.target

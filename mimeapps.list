@@ -1,0 +1,18 @@
+[Default Applications]
+application/pdf=firefox.desktop
+x-scheme-handler/discord-1345366770436800533=discord-1345366770436800533.desktop
+x-scheme-handler/discord-455712169795780630=discord-455712169795780630.desktop
+image/png=imv.desktop
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=wine-extension-docx.desktop
+text/plain=nvim.desktop
+inode/directory=org.gnome.Nautilus.desktop
+application/msword=libreoffice-writer.desktop
+text/x-python=nvim.desktop
+text/x-script.python=nvim.desktop
+image/jpeg=imv.desktop
+
+[Added Associations]
+application/pdf=firefox.desktop;
+image/png=imv.desktop;
+application/vnd.openxmlformats-officedocument.wordprocessingml.document=libreoffice-writer.desktop;wine-extension-docx.desktop;
+application/msword=libreoffice-writer.desktop;

@@ -1,0 +1,111 @@
+// Gram settings
+//
+// For information on how to configure Gram, see the Gram
+// documentation: gram://docs/configuring-gram
+//
+// To see all of Gram's default settings without changing your
+// custom settings, run `gram: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "scroll_sensitivity": 1.0,
+  "format_on_save": "off",
+  "git_panel": {
+    "tree_view": true
+  },
+  "tabs": {
+    "git_status": true
+  },
+  "tab_bar": {
+    "show": true
+  },
+  "title_bar": {
+    "show": false,
+    "show_branch_icon": true,
+    "show_onboarding_banner": true,
+    "show_menus": false
+  },
+  "status_bar": {
+    "active_encoding_button": "non_utf8",
+    "icon_size": "default",
+    "position": "bottom"
+  },
+  "search": {
+    "regex": false
+  },
+  "diagnostics": {
+    "inline": {
+      "enabled": false
+    }
+  },
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "show_background": false,
+    "enabled": false
+  },
+  "show_whitespaces": "trailing",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "active_line_width": 2,
+    "coloring": "fixed",
+    "line_width": 2
+  },
+  "show_wrap_guides": true,
+  "soft_wrap": "editor_width",
+  "hard_tabs": false,
+  "tab_size": 4,
+  "minimap": {
+    "show": "never"
+  },
+  "scrollbar": {
+    "search_results": true,
+    "git_diff": true,
+    "cursors": true,
+    "show": "auto"
+  },
+  "gutter": {
+    "min_line_number_digits": 2,
+    "folds": false,
+    "breakpoints": true,
+    "runnables": true
+  },
+  "line_number_scale": "default",
+  "auto_signature_help": false,
+  "smooth_scroll": {
+    "duration": 100,
+    "enabled": true
+  },
+  "autoscroll_on_clicks": true,
+  "sticky_scroll": {
+    "enabled": true
+  },
+  "client_side_decoration_shadow": 7.0,
+  "client_side_decoration_rounding": 5.0,
+  "rounded_selection": true,
+  "current_line_highlight": "none",
+  "cursor_shape": "bar",
+  "buffer_line_height": "comfortable",
+  "buffer_font_family": ".GramMono",
+  "helix_mode": false,
+  "vim_mode": true,
+  "base_keymap": "Minimal",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Gram (Default)",
+    "dark": "Gram (Default)"
+  },
+  "ui_font_size": 14,
+  "buffer_font_size": 14,
+  "theme": {
+    "mode": "system",
+    "light": "Melange Light",
+    "dark": "Gruvbox Dark Hard",
+  },
+  "languages": {
+      "Python": {
+          "language_servers": [
+              "ty",
+              "ruff",
+          ]
+      },
+  },
+}

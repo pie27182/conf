@@ -1,0 +1,7 @@
+[Unit]
+Description=Shutdown slgro session
+DefaultDependencies=no
+StopWhenUnneeded=true
+
+Conflicts=graphical-session.target slgro-session.target
+After=graphical-session.target slgro-session.target

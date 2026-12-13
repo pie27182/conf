@@ -1,0 +1,12 @@
+[Unit]
+Description=Wallpaper (swaybg)
+PartOf=graphical-session.target
+After=graphical-session.target
+Requisite=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/swaybg -i /home/John/.local/share/wallpapers/gruvbox-texture.png -m fill
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target

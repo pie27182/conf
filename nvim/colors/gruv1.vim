@@ -27,6 +27,7 @@ function! s:set_highlights() abort
   endif
 
   hi! link @type.builtin Type
+  hi! link @conditional  Statement
   "hi! link @module Include
 
   "hi! link Identifier           Normal
@@ -76,10 +77,10 @@ function! s:set_highlights() abort
     hi Search                   guifg=#98971a   guibg=NONE      gui=reverse
     hi StatusLineNC             guifg=#a89984   guibg=#3c3836   gui=NONE
     hi Visual                   guifg=NONE      guibg=#665c54   gui=NONE "maybe same as Pmenu or something
-    hi DiffAdd                  guifg=NONE      guibg=#3C3F28   gui=NONE
-    hi DiffChange               guifg=NONE      guibg=#493F29   gui=NONE
-    hi DiffDelete               guifg=NONE      guibg=#49282A   gui=NONE
-    hi DiffText                 guifg=NONE      guibg=#4A3325   gui=NONE
+    hi DiffAdd                  guifg=NONE      guibg=#4E4F10   gui=NONE " green
+    hi DiffChange               guifg=NONE      guibg=#3D5235   gui=NONE " blue
+    hi DiffDelete               guifg=NONE      guibg=#702018   gui=NONE " red
+    hi DiffText                 guifg=NONE      guibg=#705515   gui=NONE " yellow
     hi Comment                  guifg=#928374   guibg=NONE      gui=NONE
     hi Constant                 guifg=#d3869b   guibg=NONE      gui=NONE
     hi String                   guifg=#b8bb26   guibg=NONE      gui=NONE

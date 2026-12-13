@@ -1,0 +1,77 @@
+[buffer]
+scripting = true
+images = true
+cookie = "save"
+mark-links = true
+styling = false
+history = true
+meta-refresh = "ask"
+user-style = '''
+html, body { background: #282828 !important; color: #ebdbb2 !important; }
+a { color: #83a598; }
+a:visited { color: #d3869b; }
+h1, h2, h3, h4, h5, h6 { color: #b8bb26; }
+pre, code, kbd { background: #1d2021; color: #ebdbb2; }
+blockquote { color: #d5c4a1; border-left: 2px solid #b8bb26; }
+'''
+
+[display]
+color-mode = "true-color"
+default-background-color = "#282828"
+default-foreground-color = "#ebdbb2"
+highlight-color = "#b8bb26"
+minimum-contrast = 100
+
+[external]
+editor = "vis"
+copy-cmd = "wl-copy"
+paste-cmd = "wl-paste -n"
+download-dir = "/home/John/Downloads"
+ask-download-dir = false
+mailcap = ["/home/John/.config/chawan/mailcap"]
+auto-mailcap = "/home/John/.config/chawan/mailcap"
+
+[input]
+use-mouse = true
+
+[status]
+show-cursor-position = true
+show-hover-link = true
+
+[search]
+wrap = true
+ignore-case = "auto"
+
+# Search shortcuts
+[omnirule.go]
+match = '^go:'
+substitute-url = '''
+x => `https://www.google.com/search?gbv=1&ucbcb=1&oe=UTF-8&q=${encodeURIComponent(x.slice(x.indexOf(":") + 1))}`
+'''
+
+[omnirule.ddg]
+match = '^ddg:'
+substitute-url = '''
+x => `https://duckduckgo.com/html/?q=${encodeURIComponent(x.slice(x.indexOf(":") + 1))}`
+'''
+
+# Google compatibility
+[siteconf.google-com]
+url = '^https?://(www\.)?google\.com'
+scripting = false
+default-headers = {
+    User-Agent = "w3m/0.5.3+git20230718",
+    Accept = "text/html, text/*;q=0.5, */*;q=0.4",
+    Accept-Encoding = "gzip, deflate",
+    Accept-Language = "en;q=1.0",
+    Pragma = "no-cache",
+    Cache-Control = "no-cache"
+}
+user-style = "html, body { background: #282828 !important; color: #ebdbb2 !important }"
+
+# Google search shortcut: Ctrl+K
+[page]
+'C-k' = '() => pager.load("go:")'
+
+[start]
+visual-home = "file:///home/John/.config/chawan/home.html"

@@ -1,0 +1,27 @@
+ignore-empty-password
+show-failed-attempts
+daemonize
+font=GNU Unifont
+color=282828
+text-color=ebdbb2
+layout-text-color=ebdbb2
+line-color=b8bb26
+line-clear-color=fabd2f
+line-ver-color=b8bb26
+line-wrong-color=fb4934
+separator-color=1c1c1c00
+inside-color=1c1c1c00
+inside-ver-color=1c1c1c00
+inside-wrong-color=1c1c1c00
+inside-clear-color=1c1c1c00
+key-hl-color=b8bb26
+ring-color=1c1c1c
+ring-ver-color=b8bb26
+ring-wrong-color=1c1c1c
+ring-clear-color=1c1c1c
+text-wrong-color=fb4934
+text-ver-color=b8bb26
+text-clear-color=fabd2f
+bs-hl-color=fabd2f
+layout-bg-color=1c1c1c
+layout-border-color=b8bb26

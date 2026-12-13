@@ -1,0 +1,18 @@
+set font "Linux Libertine 10"
+set default-bg "#282828"
+set default-fg "#ebdbb2"
+set statusbar-bg "#3c3836"
+set statusbar-fg "#ebdbb2"
+set inputbar-bg "#1d2021"
+set inputbar-fg "#ebdbb2"
+set notification-error-bg "#fb4934"
+set notification-error-fg "#282828"
+set notification-warning-bg "#fabd2f"
+set notification-warning-fg "#282828"
+set notification-bg "#b8bb26"
+set notification-fg "#282828"
+set selection-clipboard clipboard
+set page-padding 8
+set statusbar-h-padding 8
+set statusbar-v-padding 4
+set guioptions ""

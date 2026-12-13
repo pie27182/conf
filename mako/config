@@ -1,11 +1,12 @@
+height=300
 layer=overlay
 background-color=#1c1c1ce5
 border-size=2
 border-color=#b8bb26ff
 border-radius=7
-font=Adwaita Sans:size=8
+font=Linux Libertine 10
 text-color=#ebdbb2ff
-default-timeout=5000
+default-timeout=12000
 
 [urgency=low]
 border-color=#3c3836ff

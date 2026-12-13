@@ -1,0 +1,40 @@
+# credentials and personal data            
+aerc/gmail.pass                            
+aerc/accounts.conf                         
+dconf/user                                 
+fish/fish_variables
+nchat/                                     
+tele/                                      
+sunshine/credentials/                      
+sunshine/portal_token                      
+sunshine/sunshine_state.json               
+sunshine/*.log*                            
+transmission/                              
+cmus/cache                                 
+cmus/*history
+cmus/autosave
+cmus/lib.pl
+environment.d/10-ssh-auth-socket.conf
+
+# local and generated files
+*.bak
+*.bak-*
+*.log
+*.log.[0-9]
+nvim/parser/
+nvim/spell/*.spl
+nvim/spell/*.sug
+vis/plugins/
+
+# secrets stay local: never commit, never push
+fish/conf.d/99-secrets.fish
+.env
+.env.*
+*.pass
+*.pem
+*.key
+*secret*
+*token*
+gomuks/config.yaml
+opencode/service.json
+access_token*

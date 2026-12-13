@@ -1,78 +1,77 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
 {
-  "assistant": {
+  "use_system_window_tabs": false,
+  "bottom_dock_layout": "contained",
+  "tab_bar": {
+    "show": true
+  },
+  "window_title_format": "${projectName}${separator}${fileName}",
+  "window_title_separator": " — ",
+  "title_bar": {
+    "open_menus_on_hover": false,
+    "button_layout": "platform_default",
+    "show_menus": false,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_onboarding_banner": true,
+    "show_project_items": true,
+    "show_worktree_name": true,
+    "show_branch_name": true,
+    "show_branch_status_icon": true
+  },
+  "edit_predictions": {
+    "provider": "zed",
+    "allow_data_collection": "yes",
+    "mode": "eager"
+  },
+  "project_panel": {
+    "button": true,
+    "title_tooltip_delay": "default",
+    "dock": "left"
+  },
+  "agent": {
+    "inline_assistant_model": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "enable_thinking": false
+    },
+    "default_profile": "ask",
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right",
     "default_model": {
-      "model": "gemini-2.0-flash-exp",
-      "provider": "google"
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "enable_thinking": true,
+      "effort": "minimal"
     },
-    "version": "2"
+    "favorite_models": [],
+    "model_parameters": []
   },
-  "auto_signature_help": true,
-  "base_keymap": "VSCode",
-  "buffer_font_family": "Iosevka",
-  "buffer_font_size": 14,
-  "buffer_font_weight": 601,
-  "buffer_line_height": "standard",
-  "current_line_highlight": "none",
-  "cursor_blink": false,
-  "features": {
-    "inline_completion_provider": "supermaven"
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
   },
-  "git": {
-    "inline_blame": {
-      "enabled": false
-    }
+  "session": {
+    "trust_all_worktrees": false
   },
-  "inlay_hints": {
-    "enabled": true,
-    "show_background": true,
-    "show_other_hints": true,
-    "show_type_hints": true
-  },
-  "languages": {
-    "C": {
-      "show_inline_completions": true
-    },
-    "C++": {
-      "show_inline_completions": true,
-      "tab_size": 2
-    },
-    "CSS": {
-      "tab_size": 2
-    },
-    "HTML": {
-      "show_inline_completions": true,
-      "tab_size": 2
-    },
-    "JSONC": {
-      "show_inline_completions": true
-    },
-    "LaTeX": {
-      "show_inline_completions": true,
-      "tab_size": 2
-    },
-    "Lua": {
-      "show_inline_completions": true
-    }
-  },
-  "relative_line_numbers": true,
-  "show_inline_completions": true,
-  "soft_wrap": "editor_width",
-  "terminal": {
-    "blinking": "off",
-    "font_size": 14,
-    "font_weight": 601
-  },
-  "theme": {
-    "dark": "Pink Light",
-    "light": "Pink Light",
-    "mode": "system"
-  },
-  "toolbar": {
-    "breadcrumbs": false,
-    "quick_actions": false,
-    "selections_menu": false
-  },
+  "base_keymap": "Zed",
+  "vim_mode": true,
   "ui_font_size": 16,
-  "ui_font_weight": 501,
-  "vim_mode": true
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "dark",
+    "light": "Gruvbox Light",
+    "dark": "Gruvbox Dark Hard",
+  },
 }

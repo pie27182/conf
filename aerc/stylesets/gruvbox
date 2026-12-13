@@ -1,0 +1,32 @@
+*.default = true
+*.normal = true
+*.fg = #ebdbb2
+*.bg = #282828
+
+border.fg = #b8bb26
+title.bg = #3c3836
+title.fg = #ebdbb2
+header.fg = #83a598
+part_mimetype.fg = #83a598
+
+msglist_unread.fg = #b8bb26
+msglist_unread.bold = true
+msglist_deleted.dim = true
+msglist_marked.bg = #3c3836
+msglist_marked.fg = #fabd2f
+
+selector_focused.bg = #3c3836
+selector_focused.fg = #b8bb26
+selector_focused.bold = true
+
+statusline_*.bg = #1d2021
+statusline_*.fg = #ebdbb2
+statusline_error.fg = #fb4934
+statusline_success.fg = #b8bb26
+statusline_warning.fg = #fabd2f
+
+completion_*.bg = #3c3836
+completion_*.fg = #ebdbb2
+completion_description.dim = true
+completion_pill.bg = #b8bb26
+completion_pill.fg = #282828

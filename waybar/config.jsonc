@@ -50,7 +50,7 @@
     "format-icons": ["", "", ""],
     "on-click": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
     "on-click-right": "helvum",
-    "scroll-step": 0.6,
+    "scroll-step": 0.07,
     "reverse-scrolling": true,
   },
   "wireplumber#source": {
@@ -81,9 +81,12 @@
     "tooltip": false,
   },
   "network": {
-    "format-wifi": " {signalStrength:2}%",
+    // "format-wifi": " {signalStrength:2}%",
+    "format-wifi": " {bandwidthDownBytes}",
     "format-disconnected": "",
     "tooltip-format": "{essid}",
+    "bandwidth-units": "kiB",
+    "interval": 3
   },
   "backlight": {
     "format": "{icon}{percent:2}%",
@@ -96,8 +99,8 @@
   },
   "clock": {
     "justify": "center", 
-    "format": " {:%H:%M}",
-    "format-alt": " {:%H:%M   %a %e %b %Y}", 
+    "format": " {:%H:%M   %a %e %b %Y}", 
+    "format-alt": " {:%H:%M}",
     "tooltip": false,
   },
   "battery": {
